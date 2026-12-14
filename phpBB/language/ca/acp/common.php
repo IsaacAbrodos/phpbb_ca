@@ -371,9 +371,9 @@ $lang = array_merge($lang, array(
 	'ERROR_MBSTRING_ENCODING_TRANSLATION'			=> 'La codificació transparent de caràcters no està configurada correctament',
 	'ERROR_MBSTRING_ENCODING_TRANSLATION_EXPLAIN'	=> '<var>mbstring.encoding_translation</var> s’ha d’establir a 0. Podeu comprovar el valor actual a la pàgina d’<samp>informació del PHP</samp>.',
 	'ERROR_MBSTRING_HTTP_INPUT'						=> 'La conversió de caràcters d’entrada HTTP no està configurada correctament',
-	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var> s’ha de deixar en blanc. Podeu comprovar el valor actual a la pàgina d’<samp>informació del PHP</samp>.',
+	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var> s’ha de deixar en blanc o configura-se amb <samp>UTF-8</samp>. Podeu comprovar el valor actual a la pàgina d’<samp>informació del PHP</samp>.',
 	'ERROR_MBSTRING_HTTP_OUTPUT'					=> 'La conversió de caràcters de sortida HTTP no està configurada correctament',
-	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var> s’ha de deixar en blanc. Podeu comprovar el valor actual a la pàgina d’<samp>informació del PHP</samp>.',
+	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var> s’ha de deixar en blanc o configura-se amb <samp>UTF-8</samp>. Podeu comprovar el valor actual a la pàgina d’<samp>informació del PHP</samp>.',
 	'ERROR_DEFAULT_CHARSET'							=> 'El joc de caràcters per defecte no està configurat correctament',
 	'ERROR_DEFAULT_CHARSET_EXPLAIN'					=> '<var>default_charset</var> s’ha d’establir a <samp>UTF-8</samp>. Podeu comprovar el valor actual a la pàgina d’<samp>informació del PHP</samp>.',
 

@@ -355,7 +355,8 @@ $lang = array_merge($lang, array(
 	'COOKIE_DOMAIN'					=> 'Domini de la galeta',
 	'COOKIE_DOMAIN_EXPLAIN'			=> 'En la majoria de casos el domini de la galeta és opcional. Deixeu-lo en blanc si no n’esteu segurs.<br><br> En el cas que tingueu el fòrum integrat amb altres aplicacions o tingueu múltiples dominis, per determinar el domini de la galeta heu de fer el següent: Si teniu una situació com <i>exemple.cat</i> i <i>forums.exemple.cat</i>, o potser <i>forums.exemple.cat</i> i <i>bloc.exemple.cat</i>, treieu els subdominis fins que tingueu el domini comú, <i>exemple.com</i> i afegiu-hi un punt al davant. En aquest cas caldria introduir .exemple.cat (fixeu-vos amb el punt al principi).',
 	'COOKIE_NAME'					=> 'Nom de la galeta',
-	'COOKIE_NAME_EXPLAIN'			=> 'Podeu posar-hi el que vulgueu. Sempre que canvieu la configuració de la galeta n’haurieu de canviar el nom.',
+	'COOKIE_NAME_EXPLAIN'			=> 'Podeu posar-hi el que vulgueu. Només pot contenir caràcters alfanumèrics, caràcters de subratllat o guions. Sempre que canvieu la configuració de la galeta n’haurieu de canviar el nom.',
+	'COOKIE_NAME_INVALID'			=> 'El nom de la galeta només pot contenir caràcters alfanumèrics, caràcters de subratllat o guions.',
 	'COOKIE_NOTICE'					=> 'Avís de galetes',
 	'COOKIE_NOTICE_EXPLAIN'			=> 'Si l’habiliteu, es mostrarà un avís de galetes als usuaris quan visitin els fòrums. És possible que sigui un requeriment legal depenent del contingut del fòrum o les extensions que tingueu habilitades.',
 	'COOKIE_PATH'					=> 'Camí de la galeta',
@@ -445,7 +446,7 @@ $lang = array_merge($lang, array(
 	'AUTH_PROVIDER_OAUTH_TITLE'					=> 'OAuth',
 	'AUTH_PROVIDER_OAUTH_SECRET'				=> 'Secret',
 
-	'APACHE_SETUP_BEFORE_USE'	=> 'Cal que configureu l’autenticació de l’Apache abans de canviar el phpBB a aquest mètode d’autenticació. Recordeu que el nom d’usuari que useu per a l’autenticació amb Apache ha de ser el mateix que el nom d’usuari al phpBB. L’autenticació amb Apache només es pot usar amb mod_php (no amb una versió CGI).',
+	'APACHE_SETUP_BEFORE_USE'	=> 'Cal que configureu l’autenticació per servidor web abans de canviar el phpBB a aquest mètode d’autenticació. El servidor web ha de proporcionar el nom d’usuari autenticat a REMOTE_USER i ha de protegir tot el fòrum. Recordeu que el nom d’usuari que useu per a l’autenticació per servidor web ha de ser el mateix que el nom d’usuari al phpBB.',
 
 	'LDAP'							=> 'LDAP',
 	'LDAP_DN'						=> '<var>dn</var> de la base LDAP',
@@ -491,7 +492,7 @@ $lang = array_merge($lang, array(
 	'SERVER_NAME'				=> 'Nom de domini',
 	'SERVER_NAME_EXPLAIN'		=> 'El nom de domini en el qual s’executa aquest servidor (per exemple: <samp>exemple.cat</samp>).',
 	'SERVER_PORT'				=> 'Port del servidor',
-	'SERVER_PORT_EXPLAIN'		=> 'El port en què s’executa el servidor, normalment el 80, canvieu-lo només si és diferent.',
+	'SERVER_PORT_EXPLAIN'		=> 'El port en què s’executa el servidor (p.ex. "443" per <em>https</em> o "80" per <em>http</em>). Canvieu-lo només si és diferent.',
 	'SERVER_PROTOCOL'			=> 'Protocol del servidor',
 	'SERVER_PROTOCOL_EXPLAIN'	=> 'S’usa com a protocol del servidor si es força aquesta configuració. Si és buit o no es força la configuració, el protocol es determina per la configuració de galeta segura (<samp>http://</samp> o <samp>https://</samp>).',
 	'SERVER_URL_SETTINGS'		=> 'Configuració de l’URL del servidor',

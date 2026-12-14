@@ -661,6 +661,7 @@ $lang = array_merge($lang, array(
 	),
 
 	'GROUPS_EXPLAIN'	=> 'Els grups d’usuaris permeten als administradors del fòrum gestionar milllor els usuaris. Per defecte se us assignarà a un grup específic (el vostre grup per defecte). Aquest grup determina com apareixeu als altres usuaris, per exemple el color del vostre nom d’usuari, avatar, rang, etc. Si l’administrador ho permet, és possible canviar el vostre grup per defecte. També se us pot assignar a altres grups o permetre que us hi afilieu. Alguns grups poden donar-vos permisos addicionals per veure determinats continguts o augmentar les vostres capacitats en altres àrees.',
+	'GROUPS_MANAGE_EXPLAIN'	=> 'Els líders de grup poden canviar detalls del seu grup d’usuaris com ara el nom, la descripció, el color, el rang o l’avatar. També poden afegir, treure i aprovar membres. Depenent dels vostres permisos, algunes d’aquestes opcions poden no estar disponibles.',
 	'GROUP_LEADER'		=> 'Grups dels que sou líder',
 	'GROUP_MEMBER'		=> 'Grups als que esteu afiliat',
 	'GROUP_PENDING'		=> 'Afiliacions pendents',

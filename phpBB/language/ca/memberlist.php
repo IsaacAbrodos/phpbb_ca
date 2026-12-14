@@ -135,6 +135,7 @@ $lang = array_merge($lang, array(
 	'USERNAME_BEGINS_WITH'	=> 'El nom de l’usuari comença per',
 	'USER_ADMIN'			=> 'Administra aquest usuari',
 	'USER_BAN'				=> 'Bandeig',
+	'USER_BANNED'			=> 'Bandejat',
 	'USER_FORUM'			=> 'Estadístiques de l’usuari',
 	'USER_LAST_REMINDED'	=> array(
 		0		=> 'No hi ha cap recordatori enviat actualment',

@@ -119,6 +119,7 @@ $lang = array_merge($lang, array(
 		2	=> '%d entrades',
 	),
 	'VIEW_UNREAD_POST'		=> 'Primera entrada no llegida',
+	'VOTE_ALREADY_CAST'		=> 'Ja heu votat en aquesta enquesta.',
 	'VOTE_SUBMITTED'		=> 'S’ha emès el vostre vot.',
 	'VOTE_CONVERTED'		=> 'No es permet el canvi de vot en enquestes convertides des d’un altre tipus de fòrum.',
 

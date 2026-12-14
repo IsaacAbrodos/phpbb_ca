@@ -232,6 +232,9 @@ $lang = array_merge($lang, array(
 	'SERVER_CONFIG'				=> 'Configuració del servidor',
 	'SCRIPT_PATH'				=> 'Camí de l’script',
 	'SCRIPT_PATH_EXPLAIN'		=> 'El camí on està ubicat el phpBB relatiu al nom de domini, p.ex. <samp>/phpBB3</samp>.',
+
+	// Errors
+	'INST_ERR_MISSING_SERVER_NAME'	=> 'Heu d’especificar un nom de domini.',
 ));
 
 // Default database schema entries...

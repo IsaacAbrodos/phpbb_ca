@@ -62,6 +62,7 @@ $lang = array_merge($lang, array(
 	'GROUP_JOIN_PENDING_CONFIRM'		=> 'Esteu segur que voleu sol·licitar l’afiliació al grup seleccionat?',
 	'GROUP_JOINED'						=> 'Us heu afiliat amb èxit al grup seleccionat.',
 	'GROUP_JOINED_PENDING'				=> 'S’ha sol·licitat amb èxit l’afiliació al grup. Si us plau, espereu-vos que un líder del grup aprovi la vostra afiliació.',
+	'GROUP_LEADER_RESTRICTED'			=> 'Alguns dels grups dels quals sou líder no es llisten aquí. Els grups especials i els grups amb permisos administratius momés poden ser gestionats pels administradors del fòrum al Tauler de control de l’administrador.',
 	'GROUP_LIST'						=> 'Gestiona els usuaris',
 	'GROUP_MEMBERS'						=> 'Membres del grup',
 	'GROUP_NAME'						=> 'Nom del grup',
@@ -80,6 +81,7 @@ $lang = array_merge($lang, array(
 	'LOGIN_EXPLAIN_GROUP'	=> 'Cal que inicieu la sessió per poder visualitzar el detalls del grup.',
 
 	'NO_LEADERS'					=> 'No sou el líder de cap grup.',
+	'NOT_ALLOWED_MANAGE_GROUP_ACP'	=> 'Els grups especials i els grups amb permisos administratius momés poden ser gestionats pels administradors del fòrum al Tauler de control de l’administrador.',
 	'NOT_LEADER_OF_GROUP'			=> 'L’operació sol·licitada no es pot dur a terme perquè no sou líder del grup seleccionat.',
 	'NOT_MEMBER_OF_GROUP'			=> 'L’operació sol·licitada no es pot dur a terme perquè no sou membre del grup seleccionat o encara no s’ha aprovat la vostra afiliació.',
 	'NOT_RESIGN_FROM_DEFAULT_GROUP'	=> 'No podeu cancel·lar l’afiliació al vostre grup per defecte.',
